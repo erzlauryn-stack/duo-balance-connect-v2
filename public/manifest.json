@@ -1,0 +1,22 @@
+{
+  "name": "DUO-BALANCE CONNECT",
+  "short_name": "DUO-BALANCE",
+  "description": "Gerez votre budget en couple avec equilibre et transparence",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f0fdfa",
+  "theme_color": "#0d9488",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
